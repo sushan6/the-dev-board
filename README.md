@@ -37,15 +37,12 @@ The physical layout focuses on tight trace routing, proper decoupling capacitor 
 <img width="295" height="527" alt="back-3d-pcb2" src="https://github.com/user-attachments/assets/748bc246-d967-4544-8249-3102aa6617c8" />
 
 
-## Flashing CircuitPython & Uploading Code
+## Quick Start
 
-This board runs on the RP2040, so you can use standard Raspberry Pi Pico CircuitPython firmware.
-
-## Flashing & Uploading Code
-
-1. **Add your code:** Save your Python script from the repository directly onto the `CIRCUITPY` drive as **`code.py`**.
-2. **Add libraries:** Make sure the required `adafruit_apa102.mpy` library file is placed inside the `lib` folder on the `CIRCUITPY` drive.
-3. **Run:** The board will automatically execute `code.py` and run the LED animation as soon as it boots up.
+1. **Connect:** Plug the board into your computer using a USB-C cable (make sure it is flashed with CircuitPython).
+2. **Add library:** Copy `adafruit_apa102.mpy` (from the [CircuitPython Library Bundle](https://circuitpython.org/libraries)) into the `CIRCUITPY/lib` folder.
+3. **Upload code:** Save the `.py` script from this repo onto the `CIRCUITPY` drive as **`code.py`**.
+4. **Run:** The board will reboot and start the onboard LEDs automatically.
 
 ## Bill of Materials (BOM)
 

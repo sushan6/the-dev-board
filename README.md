@@ -41,10 +41,11 @@ The physical layout focuses on tight trace routing, proper decoupling capacitor 
 
 This board runs on the RP2040, so you can use standard Raspberry Pi Pico CircuitPython firmware.
 
-1. **Download the firmware:** Grab the latest `.uf2` file for the **Raspberry Pi Pico** from [circuitpython.org](https://circuitpython.org/board/raspberry_pi_pico/).
-2. **Enter bootloader mode:** Hold down the `BOOTSEL` button (`SW1`), plug the USB-C cable into your computer, and then let go of the button.
-3. **Flash the board:** A drive named `RPI-RP2` will pop up on your computer. Drag and drop the `.uf2` file onto it. The board will disconnect and reboot automatically.
-4. **Add your code:** Once it reboots, a new drive called `CIRCUITPY` will show up. Save your Python script as `code.py` inside that drive (along with any libraries in the `lib` folder), and it will start running automatically.
+## Flashing & Uploading Code
+
+1. **Add your code:** Save your Python script from the repository directly onto the `CIRCUITPY` drive as **`code.py`**.
+2. **Add libraries:** Make sure the required `adafruit_apa102.mpy` library file is placed inside the `lib` folder on the `CIRCUITPY` drive.
+3. **Run:** The board will automatically execute `code.py` and run the LED animation as soon as it boots up.
 
 ## Bill of Materials (BOM)
 
